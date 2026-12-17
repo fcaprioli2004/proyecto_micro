@@ -4,7 +4,6 @@ Tres placas Blue Pill (STM32F103C8T6) coordinan una cinta transportadora, el lle
 
 **[Ver video del proceso](https://drive.google.com/file/d/16ziQj0htBEQHr0au6mLrFx2Uhjh90Q3G/view?usp=sharing)** · [Informe técnico](Informe%20Proyecto%20MyEP%20-%20Caprioli%2C%20Ortiz.docx) · [Fotos y esquemas](images/)
 
-<img src="images/montaje_completo_1.jpg" alt="Montaje del prototipo de llenado y clasificación" width="680">
 
 ## Mi aporte
 
